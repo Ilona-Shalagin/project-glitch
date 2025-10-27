@@ -1,160 +1,104 @@
-body{
-    background-color:#FFEBC9;
+body {
+    background-image: url("https://cdn.glitch.me/80fe74b1-e667-4233-90c4-2b4a8a4afcf5%2Ffood4.jpeg?v=1633989601054");
+    background-repeat: no-repeat;
     background-size: cover;
-}
-.header{
-    display: flex;
-    justify-content: center;
-}
-h1,h3, label{
-    font-family: 'Dancing Script', cursive;
-    font-size: 60px; 
-    color: #753422;
-}
-h2{
-    font-family: 'Dancing Script', cursive;
-    font-size: 50px; 
-    color: #B05B3B;
-
-}
-
-.one{
-    background-image: url(https://cdn.glitch.com/2f993e70-dba2-45fe-9508-ec8bbc222a60%2Fmargarita.jpg?v=1631302982102);
- 
-}
-.two{
-    background-image: url(https://cdn.glitch.com/2f993e70-dba2-45fe-9508-ec8bbc222a60%2Fmartini.jpg?v=1631302995937);
-}
-.three{
-    background-image: url(https://cdn.glitch.com/2f993e70-dba2-45fe-9508-ec8bbc222a60%2FredWine.jpg?v=1631303021033);
-}
-.four{
-    background-image: url(https://cdn.glitch.com/2f993e70-dba2-45fe-9508-ec8bbc222a60%2Fmojito.jpg?v=1631303001431);
-}
-.five{
-    background-image: url(https://cdn.glitch.com/2f993e70-dba2-45fe-9508-ec8bbc222a60%2FpinaColada.jpg?v=1631303015765);
-}
-.six{
-    background-image: url(https://cdn.glitch.com/2f993e70-dba2-45fe-9508-ec8bbc222a60%2FlongIslandIcedTea.jpg?v=1631302990566);
-}
-.seven{
-    background-image: url(https://cdn.glitch.com/2f993e70-dba2-45fe-9508-ec8bbc222a60%2Fwhiskey.jpg?v=1631303025483);
-}
-.container{
-    display:flex;
-}
-.item{
-    background-size: cover;
-    height:90vh;
-    background-position: center;
-    font-family: 'Dancing Script', cursive;
-    flex:1;
-    margin:5px;
-    position: relative;
-}
-h4{
-    position: absolute;
-    color:#fff;
-    left:40px;
-    font-size: 30px;
-    font-size: 0;
-}
-.par{
-    position: absolute;
-    left:20px;
-    bottom: 40px;
-    color:#fff;
-    font-size: 25px;
-    font-size: 0;
-}
-.selected{
-    flex:5;
-}
-.selected h4{
-    font-size: 50px;
-    transition: all 1s ease-in;
-}
-.selected .par{
-    font-size: 30px;
-    transition: all 1s ease-in;
-}
-.text-input{
-    background-color:#fff;
-    border: none;
-    padding:10px 20px;
-}
-.btn{
-    background-color:#9c8374;
-    font-family: 'Dancing Script', cursive;
-    font-size: 30px;
-
-}
-
-@media all and (max-width: 800px ) {
-    h2{
-        font-size:35px;
+    background-position:left;
+    background-color:rgba(178, 243, 241, 0.28);
     }
-}
-@media all and (max-width: 500px ) {
-    h2{
-        font-size:22px;
-    }
-    h3{
-        font-size:30px;
-    }
-    label{
-        font-size:20px;
-    }
-    .text-input{
-        padding:1px 2px;
-    }
-    .btn{
-        font-size: 20px;
-    }
-    .selected.par{
-        font-size:5px;
-    }
-    .selected h4{
-        font-size:20px;
-    }
-}
-
-
-@media all and (max-width: 800px ) {
-    .container{
+    #container{
+        background-color:rgba(178, 243, 241, 0.28);
         display: flex;
         flex-direction: column;
-        height:100vh;
+        flex-wrap: wrap;
+        width:600px;
+        height:725px;
+        border-radius: 40px;
+        color:white;
     }
-    h2{
-        font-size:40px;
-    }
-}
-@media all and (max-width: 500px ) {
-    .container{
+    form{
         display: flex;
         flex-direction: column;
-        height:100vh;
+        font-family: 'Montserrat', sans-serif;
+        margin: 20px;
+        padding:20px;
     }
-    h2{
-        font-size:20px;
+    h1{
+        align-self: center;
+        font-family: 'Montserrat', sans-serif;
+        color:#F7DBF0;
     }
-    h3{
-        font-size:25px;
+    input{
+        font-family: 'Montserrat', sans-serif;
+        padding:5px;
     }
-    label{
-        font-size:20px;
+    #addTip{
+        background-color: #78DEC7;
+        border:none;
+        border-radius:10px;
+        padding:5px;
+        font-family: 'Montserrat', sans-serif;
     }
-    .text-input{
-        padding:1px 2px;
+    #btn{
+        background-color: #F7DBF0;
+        padding: 10px;
+        border-radius: 10px;
+        border:none;
+        margin-top: 10px;
     }
-    .btn{
-        font-size: 20px;
+    #tip{
+        font-family: 'Montserrat', sans-serif;
+        display:none;
     }
-    .selected .par{
-        font-size:20px;
+    #showTotalAmountToPay{
+        display: flex;
     }
-    .selected h4{
-        font-size:25px;
+    #billSplit,#totalTip,#totalAmount{
+        font-family: 'Montserrat', sans-serif;
+        background-color: rgba(147,198,142,0.9);
+        margin: 20px;
+        padding: 20px;
+        border-radius: 10px;
+        border: 1px solid black;
     }
-}
+
+   @media all and ( max-width: 800px ) {
+        body{
+            width:700px;
+            height:900px;
+
+        }
+        #container{
+            width:650px;
+            margin-left: 20px;
+            height:880px;
+        }
+    }
+    
+    @media all and ( max-width: 480px ) {
+        body{
+            width:380px;
+        }
+        #container{
+            width:320px;
+            margin-right:50px ;
+        }
+        #billSplit,#totalTip,#totalAmount{
+            margin:5px;
+            width:50px;
+        }
+        form{
+            width:300px;
+            
+        }
+        h1{
+            font-size: 25px;
+        }
+        #addTip, #btn{
+            width:200px;
+        }
+        #tip{
+            width:200px;
+        }
+    
+    }
+    

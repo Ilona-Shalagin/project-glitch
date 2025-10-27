@@ -1,14 +1,42 @@
-const items = document.querySelectorAll('.item');
+const button = document.querySelector("#btn");
+button.addEventListener("click", calculateAmount);
 
-items.forEach(item => {
-    item.addEventListener('mouseover', () => {
-        removeFocus();
-        //console.log("clicked!!!");
-        item.classList.add('selected');   
-    })
-    removeFocus = () => {
-        items.forEach(item => {
-            item.classList.remove('selected');
-        })
+const buttonTip = document.querySelector("#addTip");
+buttonTip.addEventListener("click",showTip);
+
+function showTip(e){
+    e.preventDefault();
+    tip.style.display="block";
+}
+
+function calculateAmount(e) {
+    e.preventDefault();
+    const bill = document.querySelector("#bill").value;
+    const people = document.querySelector("#people").value;
+    const tip = document.querySelector("#tip").value;
+     
+    if (bill==="" || people==="" || people < 1) {
+        Swal.fire({
+            icon: 'error',
+            title: 'Oops...',
+            text: 'Please enter your information!',
+          })
     }
-}) 
+    let amountPerPerson = bill/people;
+    let tipPerPerson = (bill*tip)/people;
+    let totalSum = amountPerPerson + tipPerPerson;
+
+    amountPerPerson = amountPerPerson.toFixed(2);
+    tipPerPerson = tipPerPerson.toFixed(2);
+    totalSum = totalSum.toFixed(2);
+    
+    document.querySelector("#dividedBill").textContent = amountPerPerson;
+    document.querySelector("#dividedTip").textContent = tipPerPerson;
+    document.querySelector("#billAndTip").textContent = totalSum
+
+}
+
+gsap.from("#container",{x:600,duration:2,opacity:0,})
+gsap.from("h1",{y:-100,duration:2,opacity:0,delay:0.8})
+gsap.from("form",{duration:2,opacity:0,delay:2})
+gsap.from("#showTotalAmountToPay",{duration:2,opacity:0,delay:2.5})
